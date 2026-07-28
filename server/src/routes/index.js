@@ -1,0 +1,36 @@
+const express = require('express');
+const router = express.Router();
+
+router.use('/auth', require('./auth.routes'));
+router.use('/dashboard', require('./dashboard.routes'));
+router.use('/employees', require('./employee.routes'));
+router.use('/organization', require('./organization.routes'));
+router.use('/attendance', require('./attendance.routes'));
+router.use('/shifts', require('./shift.routes'));
+router.use('/leave', require('./leave.routes'));
+router.use('/overtime', require('./overtime.routes'));
+router.use('/payroll', require('./payroll.routes'));
+router.use('/tax', require('./tax.routes'));
+router.use('/recruitment', require('./recruitment.routes'));
+router.use('/onboarding', require('./onboarding.routes'));
+router.use('/performance', require('./performance.routes'));
+router.use('/competency', require('./competency.routes'));
+router.use('/career', require('./career.routes'));
+router.use('/lms', require('./lms.routes'));
+router.use('/assets', require('./asset.routes'));
+router.use('/reimbursement', require('./reimbursement.routes'));
+router.use('/medical', require('./medical.routes'));
+router.use('/hse', require('./hse.routes'));
+router.use('/employee-relations', require('./employeeRelations.routes'));
+router.use('/letters', require('./letter.routes'));
+router.use('/contracts', require('./contract.routes'));
+router.use('/exit', require('./exit.routes'));
+router.use('/ess', require('./ess.routes'));
+router.use('/mss', require('./mss.routes'));
+router.use('/workflow', require('./workflow.routes'));
+router.use('/notifications', require('./notification.routes'));
+router.use('/reports', require('./report.routes'));
+router.use('/ai', require('./ai.routes'));
+router.use('/admin', require('./admin.routes'));
+
+module.exports = router;
